@@ -1,0 +1,16 @@
+Ref,Value,Footprint,Populate EXT,Populate INT,Notes
+U1,ATtiny85-20SU,SOIC-8 3.9x4.9 P1.27,Yes,Yes,ATtiny85
+U2,MCP6541,SOT-23-5,Yes,No,True comparator; push-pull output
+R1,100R,0603,Yes,Yes,Series protection between PB3 and coil
+R2,3.3M,0603,Yes,Yes,Threshold upper resistor
+R3,100k,0603,Yes,Yes,Threshold lower resistor; threshold ~97mV at 3.3V
+R4,10k,0603,Yes,Yes,RESET pull-up
+C1,100n,0603,Yes,Yes,ATtiny decoupling
+C2,10u,0805,Yes,Yes,"Bulk supply, optional but recommended"
+C4,100n,0603,Yes,No,MCP6541 decoupling
+"D1,D2",BAT54,SOD-323,Yes,Yes,Schottky rail clamps at coil node
+SJ1,EXT_WAKE_ENABLE,Solder jumper,Closed,Open,Connects U2 OUT to PB4
+J1,AVR-ISP-6,2x3 2.54mm,Yes,Yes,"Standard pinout: 1 MISO,2 VCC,3 SCK,4 MOSI,5 RESET,6 GND"
+J2,COIL,1x2 2.54mm,Yes,Yes,"External ~1kΩ coil; pin1 COIL_NODE, pin2 GND"
+J3,POWER 3V3,1x2 2.54mm,Yes,Yes,3.3V and GND
+TP1-TP6,Test points,D1.0mm pad,Optional,Optional,"VCC,GND,COIL,VTH,WAKE,AUX"

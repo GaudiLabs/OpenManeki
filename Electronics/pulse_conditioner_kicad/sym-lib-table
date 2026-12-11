@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "pulse_conditioner-rescue")(type "Legacy")(uri "${KIPRJMOD}/pulse_conditioner-rescue.lib")(options "")(descr ""))
+)

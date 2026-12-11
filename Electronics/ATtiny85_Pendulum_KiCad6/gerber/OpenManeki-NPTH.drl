@@ -1,0 +1,29 @@
+M48
+; DRILL file {KiCad 6.0.11-2627ca5db0~126~ubuntu22.04.1} date Di 24 Nov 2026 13:43:41
+; FORMAT={-:-/ absolute / inch / decimal}
+; #@! TF.CreationDate,2026-11-24T13:43:41+01:00
+; #@! TF.GenerationSoftware,Kicad,Pcbnew,6.0.11-2627ca5db0~126~ubuntu22.04.1
+; #@! TF.FileFunction,NonPlated,1,2,NPTH
+FMAT,2
+INCH
+; #@! TA.AperFunction,NonPlated,NPTH,ComponentDrill
+T1C0.0390
+; #@! TA.AperFunction,NonPlated,NPTH,ComponentDrill
+T2C0.1260
+%
+G90
+G05
+T1
+X4.2083Y-4.3444
+X4.2083Y-4.4244
+X4.4083Y-4.3844
+T2
+X3.2677Y-2.6378
+X3.2677Y-3.5039
+X3.2677Y-4.3701
+X3.937Y-3.937
+X4.6063Y-2.6378
+X4.6063Y-3.5039
+X4.6063Y-4.3701
+T0
+M30

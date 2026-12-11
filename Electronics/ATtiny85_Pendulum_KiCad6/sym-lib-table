@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "Pendulum")(type "KiCad")(uri "${KIPRJMOD}/Pendulum_symbols.kicad_sym")(options "")(descr "ATtiny85 Pendulum project symbols"))
+)

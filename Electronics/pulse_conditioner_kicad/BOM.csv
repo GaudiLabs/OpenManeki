@@ -1,0 +1,16 @@
+Reference,Value,Description,Footprint,Notes
+U1,MCP6022,Dual rail-to-rail op-amp,SOIC-8 3.9x4.9mm P1.27mm,"A1 threshold detector; A2 one-shot comparator"
+R1,72k,One-shot timing resistor,0603,With C1 gives about 499 us
+R2,1M,Optional hysteresis resistor,0603,DNP by default
+R3,64.9k,50 mV reference upper resistor,0603,1% or better
+R4,1.00k,50 mV reference lower resistor,0603,1% or better
+R5,100k,Positive feedback injection resistor,0603,Tune for input source impedance
+R6,10k,1.65 V bias upper resistor,0603,1%
+R7,10k,1.65 V bias lower resistor,0603,1%
+C1,10nF,One-shot timing capacitor,0603,"Use C0G/NP0 if pulse-width stability matters"
+C2,100nF,Supply decoupling capacitor,0603,Place close to U1
+D1,BAT54,Negative RC clamp,SOT-23,"Cathode at RC_NODE; anode at GND"
+D2,BAT54,Positive-only feedback diode,SOT-23,"Cathode at SIG_IN; anode toward R5/PULSE_OUT"
+J1,INPUT,Input connector,1x1 2.54mm,
+J2,PULSE_OUT,Pulse output connector,1x1 2.54mm,
+J3,POWER,3.3 V and GND connector,1x2 2.54mm,
