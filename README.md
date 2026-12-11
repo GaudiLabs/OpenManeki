@@ -43,7 +43,7 @@ I developed a SolidWorks model to test the pendulum mechanism and electronics, f
 
 The current circuit consumes approximately **100 µA** on average. Clocking the microcontroller down to 128 kHz could potentially reduce this to **below 20 µA**.
 
-That is 200 times less current than a conventional LED running at 20 mA, or more than 1,000 times less at the projected current consumption.
+That is 200 times less current than a conventional LED running at 20 mA.
 
 At 10 µA per figurine, **2,000 beckoning cats could run on the same current as a single glowing LED.**
 
