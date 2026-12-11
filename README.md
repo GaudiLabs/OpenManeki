@@ -39,7 +39,7 @@ I developed a SolidWorks model to test the pendulum mechanism and electronics, f
   <img src="images/TestStage.webp" alt="Electromagnetic pendulum mechanism on the development test stand" width="340">
 </p>
 
-## Power consumption
+## Low Power consumption
 
 The current circuit consumes approximately **100 µA** on average. Clocking the microcontroller down to 128 kHz could potentially reduce this to **below 20 µA**.
 
